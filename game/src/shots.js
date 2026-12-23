@@ -30,6 +30,12 @@ export function stageShot(name, world) {
         break;
       }
     }
+    // Then drive on toward the Beacon so the frame shows travel, not a
+    // parked cart: up to 10 s of game time, stopping if the run ends.
+    for (let i = 0; i < 10 / STEP; i++) {
+      if (world.state.over) break;
+      world.step(STEP, steerTo(world.state, world.beacon.x, world.beacon.y), 0);
+    }
     return { screen: SCREEN_PLAY, best: null };
   }
   if (name === 'end') {

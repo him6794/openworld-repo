@@ -29,7 +29,7 @@ export const GAME = {
   relicCount: 3,
   escapeSeconds: 20,     // survive after depositing all relics at the Beacon
   houndSpawnInterval: 2.2, houndSpeed: 165, houndTouchCd: 0.8,
-  rumorRadius: 60,
+  rumorRadius: 90, // travellers' rumours reveal relic sightings on the minimap sooner
   shrineRadius: 44,
   beaconRadius: 70,
   landmarkHealRadius: 90,
